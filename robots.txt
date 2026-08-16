@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aa83736637-pixel.github.io/next-code/sitemap.xml
